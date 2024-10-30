@@ -39,3 +39,9 @@ Remote server menggunakan SSH (Secure Shell) adalah metode untuk mengakses dan m
 
 
 ![image](https://github.com/user-attachments/assets/c8ba9df2-d287-4d11-87d6-85d2f82e42b6)
+
+
+- Jika sudah terkoneksi maka akan tampil pada putty
+
+
+![image](https://github.com/user-attachments/assets/01606ed7-a24f-4430-94d9-051b72dc7abe)
