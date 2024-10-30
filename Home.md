@@ -35,6 +35,7 @@ Remote server menggunakan SSH (Secure Shell) adalah metode untuk mengakses dan m
 ![image](https://github.com/user-attachments/assets/43cc1c78-c020-418e-ab09-5fec9a0828af)
 
 
-- Keenam
+- Keenam memasukkan ip ke putty dan mengubah port menjadi 40
 
 
+![image](https://github.com/user-attachments/assets/c8ba9df2-d287-4d11-87d6-85d2f82e42b6)
