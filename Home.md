@@ -1,5 +1,9 @@
 Nama : Tria Utami
+
+
 Nim : 09011282227046
+
+
 Kelas : SK3A
 
 **REMOTE LINUX SERVER MENGGUNAKAN SSH**
@@ -7,7 +11,7 @@ Kelas : SK3A
 
 Remote server menggunakan SSH (Secure Shell) adalah metode untuk mengakses dan mengelola server yang berada di lokasi berbeda secara aman melalui jaringan, biasanya internet. SSH menggunakan enkripsi untuk melindungi data yang dikirim antara pengguna dan server, sehingga aktivitas remote tersebut aman dari penyadapan atau serangan pihak ketiga. Melalui SSH, pengguna dapat masuk ke server, mengeksekusi perintah, mengelola file, serta mengelola aplikasi dan konfigurasi sistem, seolah-olah mereka bekerja langsung di server tersebut. Biasanya, koneksi SSH dilakukan melalui terminal atau command line menggunakan perintah ssh username@server_ip_address, di mana pengguna akan diminta untuk memasukkan password atau kunci autentikasi. Penggunaan SSH sangat umum dalam pengelolaan server Linux atau Unix dan memungkinkan administrator untuk melakukan tugas-tugas administratif, pemeliharaan, dan pemecahan masalah dari jarak jauh dengan aman dan efisien.
 
-Langka Langkah Remote Linux Server
+**Langka Langkah Remote Linux Server**
 
 - Langkah pertama membuka ubuntu server lalu login keterminal sebagai root
 - Kedua menginstal OPPENSSH ke dalam terminal ubuntu server
@@ -15,4 +19,8 @@ Langka Langkah Remote Linux Server
 
 ![image](https://github.com/user-attachments/assets/8fa6fcec-e90c-4eda-b40b-b7f9f85401eb)
 
-- Ketiga 
+- Ketiga start ssh dan cek status service oppenssh untuk mengetahui ssh sudah active atau inactive
+
+
+![image](https://github.com/user-attachments/assets/4209162d-81a9-4e5a-b8bb-448547fb8885)
+
