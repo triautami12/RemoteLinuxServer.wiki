@@ -24,3 +24,11 @@ Remote server menggunakan SSH (Secure Shell) adalah metode untuk mengakses dan m
 
 ![image](https://github.com/user-attachments/assets/4209162d-81a9-4e5a-b8bb-448547fb8885)
 
+
+- Keempat konfigurasi yang dilakukan untuk mengubah port SSH menjadi 40
+
+
+![image](https://github.com/user-attachments/assets/c5b91e55-eb21-4f18-bc1a-42c350fd6893)
+
+
+
