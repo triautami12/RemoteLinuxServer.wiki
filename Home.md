@@ -1,10 +1,10 @@
-Nama : Tria Utami
+**Nama : Tria Utami**
 
 
-Nim : 09011282227046
+**Nim : 09011282227046**
 
 
-Kelas : SK3A
+**Kelas : SK3A**
 
 **REMOTE LINUX SERVER MENGGUNAKAN SSH**
 
@@ -31,4 +31,6 @@ Remote server menggunakan SSH (Secure Shell) adalah metode untuk mengakses dan m
 ![image](https://github.com/user-attachments/assets/c5b91e55-eb21-4f18-bc1a-42c350fd6893)
 
 
+- Kelima mengecek IPCONFIG dari command prompt windows
+![image](https://github.com/user-attachments/assets/43cc1c78-c020-418e-ab09-5fec9a0828af)
 
